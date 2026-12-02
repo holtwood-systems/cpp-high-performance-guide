@@ -2,12 +2,12 @@ name: Docs (GitHub Pages)
 
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'docs/**'
       - '.github/workflows/pages.yml'
   pull_request:
-    branches: [master]
+    branches: [main]
     paths:
       - 'docs/**'
       - '.github/workflows/pages.yml'
