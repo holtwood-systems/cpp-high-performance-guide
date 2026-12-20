@@ -229,4 +229,5 @@ task_plan.md
 .agents/*
 !.agents/notes/
 !.agents/notes/**
+!.agents/skills/
 .codex/
